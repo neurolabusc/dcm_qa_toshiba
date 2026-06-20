@@ -18,11 +18,12 @@
 	"ProtocolName": "DTI ortho",
 	"ScanningSequence": "SE\\EP",
 	"SequenceVariant": "NONE",
+	"PulseSequenceType": "Spin Echo EPI",
 	"ScanOptions": "PFP",
 	"SequenceName": "SEEPI2D+0.7",
 	"ImageType": ["ORIGINAL", "PRIMARY", "GDC"],
 	"SeriesNumber": 7006,
-	"AcquisitionTime": "10:48:7.000000",
+	"AcquisitionTime": "10:48:07.000000",
 	"AcquisitionNumber": 9,
 	"SliceThickness": 3,
 	"SpacingBetweenSlices": 3,
@@ -37,6 +38,7 @@
 	"AcquisitionMatrixPE": 64,
 	"ReconMatrixPE": 64,
 	"ParallelAcquisitionTechnique": "SPEEDER",
+	"AcquisitionDuration": 150,
 	"PixelBandwidth": 1563,
 	"PhaseEncodingAxis": "j",
 	"ImageOrientationPatientDICOM": [
@@ -48,5 +50,5 @@
 		0	],
 	"InPlanePhaseEncodingDirectionDICOM": "COL",
 	"ConversionSoftware": "dcm2niix",
-	"ConversionSoftwareVersion": "v1.0.20260416"
+	"ConversionSoftwareVersion": "v1.0.20260620"
 }
